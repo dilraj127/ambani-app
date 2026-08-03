@@ -47,11 +47,11 @@ function renderPage() {
     offerList.append(item);
   });
 
-  document.querySelectorAll("[data-download-link]").forEach((link) => {
-    link.href = APP_CONFIG.downloadUrl;
-    link.download = "";
-    link.setAttribute("aria-label", `Download ${APP_CONFIG.name}`);
-  });
+  // document.querySelectorAll("[data-download-link]").forEach((link) => {
+  //   link.href = APP_CONFIG.downloadUrl;
+  //   link.download = "";
+  //   link.setAttribute("aria-label", `Download ${APP_CONFIG.name}`);
+  // });
 }
 
 renderPage();
