@@ -1,7 +1,7 @@
 /* Edit this single object when replacing the app's public details. */
 const APP_CONFIG = Object.freeze({
   name: "Ambani App",
-  downloadUrl: "https://ambanimatka.club/ambani_matka.apk",
+  downloadUrl: "https://ambanimatka.online/assets/apkk/ambani-matka.apk",
   downloadCount: "387K+ downloads",
   verifiedMessage: "100% verified app · Trusted by 2.8 lakh+ users",
   notice: "Play responsibly. For adults only.",
